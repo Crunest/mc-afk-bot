@@ -1,6 +1,6 @@
 FROM node:22-bookworm-slim
 
-RUN apt-get update && apt-get install -y openjdk-21-jre-headless curl && \
+RUN apt-get update && apt-get install -y default-jre-headless curl && \
     rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
