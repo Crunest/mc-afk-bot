@@ -10,7 +10,7 @@ const botArgs = {
   host: process.env.MC_HOST,
   port: parseInt(process.env.MC_PORT),
   username: 'admin',
-  version: '26.3',
+  version: '26.1',
 };
 
 let activityInterval;
