@@ -8,7 +8,7 @@ WORKDIR /app
 COPY package.json ./
 RUN npm install
 
-RUN curl -L -o ViaProxy.jar "https://github.com/releases/download/v3.5.1/ViaProxy-3.5.1.jar"
+RUN curl -L -o ViaProxy.jar "https://github.com/ViaVersion/ViaProxy/releases/download/v3.5.1/ViaProxy-3.5.1.jar"
 
 COPY bot.js ./
 
