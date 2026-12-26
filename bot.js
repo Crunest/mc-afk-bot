@@ -9,7 +9,7 @@ http.createServer((req, res) => {
 const botArgs = {
   host: process.env.MC_HOST,
   port: parseInt(process.env.MC_PORT),
-  username: 'admin',
+  username: 'test_player_admin',
   version: '1.21.11',
 };
 
